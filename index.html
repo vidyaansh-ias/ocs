@@ -19,33 +19,65 @@ For permission, contact Vidyaansh IAS on WhatsApp 7847979697.
 <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2:wght@800&family=Kalam:wght@700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light}*{box-sizing:border-box}
-body{margin:0;min-height:100vh;font:16px/1.5 Nunito,system-ui,sans-serif;color:#1F2A24;background:radial-gradient(circle at 12% 8%,rgba(255,210,63,.35),transparent 34%),radial-gradient(circle at 92% 22%,rgba(143,227,192,.45),transparent 36%),linear-gradient(160deg,#E6F9EF 0%,#FFFDF2 48%,#FFF3D1 100%)}
-.w{max-width:440px;margin:0 auto;padding:22px 16px 30px}
-.lg{display:block;height:44px;width:auto;margin:0 auto 10px}
-h1{font:800 26px/1.15 "Baloo Bhaina 2",sans-serif;text-align:center;margin:0}
-.tg{text-align:center;font:700 17px Kalam,cursive;color:#B87500;margin:4px 0 16px}
-.cd{background:#fff;border-radius:20px;padding:18px;box-shadow:0 0 0 3px #FFD23F,0 14px 30px -18px rgba(23,163,116,.5)}
-.tb{display:flex;background:#E3F8EE;border-radius:12px;padding:4px;margin-bottom:14px}
-.tb button{flex:1;border:0;background:transparent;min-height:40px;border-radius:9px;font:800 15px Nunito,sans-serif;color:#5e6a64;cursor:pointer}
-.tb button.on{background:#fff;color:#17A374;box-shadow:0 1px 4px rgba(0,0,0,.08)}
-label{display:block;font-weight:800;font-size:14px;margin:0 0 4px}
-input,select{width:100%;font:16px Nunito,sans-serif;padding:10px 12px;min-height:44px;border:1px solid #DCE6D6;border-radius:12px;background:#fff;color:#1F2A24;margin-bottom:12px}
+body{margin:0;min-height:100vh;font:16px/1.5 Nunito,system-ui,sans-serif;color:#1F2A24;overflow-x:hidden;
+background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' fill='none' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg stroke='%2317A374' opacity='.22'%3E%3Cpath d='M18 30h22a6 6 0 0 1 6 6v26a5 5 0 0 0-5-5H18zM74 30H52a6 6 0 0 0-6 6v26a5 5 0 0 1 5-5h23z'/%3E%3Ccircle cx='170' cy='150' r='16'/%3E%3Cpath d='M154 150h32M170 134c-6 5-6 27 0 32M170 134c6 5 6 27 0 32'/%3E%3C/g%3E%3Cg stroke='%237C47DA' opacity='.2'%3E%3Cpath d='M150 30l28 12-28 12-28-12zM134 47v12c8 7 24 7 32 0V47M178 42v14'/%3E%3Cpath d='M40 140l34-34 8 8-34 34-11 3z'/%3E%3C/g%3E%3Cg stroke='%23E8532F' opacity='.2'%3E%3Cpath d='M100 104a14 14 0 1 1 18 13v7h-8v-7a14 14 0 0 1-10-13zM110 132h8'/%3E%3Cpath d='M30 196l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z'/%3E%3C/g%3E%3Cg stroke='%232F7DE1' opacity='.2'%3E%3Crect x='112' y='180' width='34' height='26' rx='3'/%3E%3Cpath d='M112 188h34M122 180v-4M136 180v-4'/%3E%3Cpath d='M196 92a10 10 0 1 0 0 1'/%3E%3C/g%3E%3C/svg%3E") 0 0/220px 220px,
+radial-gradient(circle at 10% 6%,rgba(255,210,63,.45),transparent 32%),radial-gradient(circle at 95% 30%,rgba(143,227,192,.55),transparent 36%),radial-gradient(circle at 15% 95%,rgba(214,198,255,.5),transparent 36%),linear-gradient(165deg,#E9FAF1 0%,#FFFDF3 50%,#FFF0D6 100%);background-attachment:fixed}
+.w{max-width:460px;margin:0 auto;padding:18px 16px 30px;position:relative}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.plate{background:#fff;border:2px solid #1F2A24;border-radius:16px;padding:6px 12px;box-shadow:3px 3px 0 #1F2A24}
+.lg{display:block;height:38px;width:auto}
+.pill{font:800 13px Nunito,sans-serif;background:#FFD23F;color:#1F2A24;border:2px solid #1F2A24;border-radius:999px;padding:3px 12px;transform:rotate(3deg);box-shadow:2px 2px 0 #1F2A24;white-space:nowrap}
+.hero{display:grid;grid-template-columns:1fr 132px;align-items:center;gap:6px}
+h1{font:800 34px/1.02 "Baloo Bhaina 2",sans-serif;margin:0;color:#1F2A24}
+h1 span{color:#0B7A56;position:relative;display:inline-block}
+h1 span svg{position:absolute;left:0;bottom:-8px;width:100%;height:12px}
+.tg{font:700 19px Kalam,cursive;color:#5B2BB5;margin:10px 0 0}
+.art{width:132px;height:auto}
+.feat{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 16px}
+.feat span{font:800 13px Nunito,sans-serif;background:#fff;border:2px solid #1F2A24;border-radius:999px;padding:3px 10px;display:flex;align-items:center;gap:6px}
+.feat span:nth-child(odd){transform:rotate(-1.5deg)}.feat span:nth-child(even){transform:rotate(1.5deg)}
+.feat i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.cd{background:#fff;border:2px solid #1F2A24;border-radius:22px;padding:18px;box-shadow:6px 6px 0 #1F2A24;position:relative}
+.cd::before{content:"";position:absolute;top:-14px;left:50%;width:84px;height:24px;margin-left:-42px;background:rgba(255,210,63,.85);border:1px dashed #C99A00;transform:rotate(-3deg);border-radius:3px}
+.tb{display:flex;background:#FFF6D1;border:2px solid #1F2A24;border-radius:14px;padding:4px;margin-bottom:14px;gap:4px}
+.tb button{flex:1;border:0;background:transparent;min-height:42px;border-radius:10px;font:800 15px Nunito,sans-serif;color:#1F2A24;-webkit-text-fill-color:#1F2A24;cursor:pointer}
+.tb button.on{background:#17A374;color:#fff;-webkit-text-fill-color:#fff;box-shadow:2px 2px 0 #1F2A24}
+label{display:block;font-weight:800;font-size:14px;margin:0 0 4px;color:#1F2A24}
+input,select{width:100%;font:16px Nunito,sans-serif;padding:10px 12px;min-height:46px;border:2px solid #CFDCC8;border-radius:12px;background:#FBFFF9;color:#1F2A24;-webkit-text-fill-color:#1F2A24;margin-bottom:12px}
+input:focus,select:focus{border-color:#17A374;background:#fff;outline:0;box-shadow:0 0 0 3px rgba(255,210,63,.6)}
+input::placeholder{color:#7d877f;-webkit-text-fill-color:#7d877f}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.go{width:100%;min-height:46px;border:0;border-radius:12px;font:800 16px Nunito,sans-serif;color:#fff;background:#17A374;box-shadow:3px 3px 0 #0E7A55;cursor:pointer}
-.go.r{background:#E8532F;box-shadow:3px 3px 0 #B33C1F}.go:disabled{opacity:.6}
-.er{color:#C23E1E;font-weight:800;font-size:14px;margin:0 0 10px}.er:empty{display:none}
-.sm{font-size:13px;color:#5e6a64}
-:focus-visible{outline:3px solid #F4C542;outline-offset:2px}
-#ld{text-align:center;padding:40px 0;font-weight:700}
-.cp{margin-top:18px;font-size:12px;color:#5e6a64;line-height:1.45}.cp p{margin:0 0 6px}
+.go{width:100%;min-height:50px;border:2px solid #1F2A24;border-radius:14px;font:800 17px "Baloo Bhaina 2",Nunito,sans-serif;color:#fff;-webkit-text-fill-color:#fff;background:#0E8A60;box-shadow:4px 4px 0 #1F2A24;cursor:pointer;transition:transform .12s,box-shadow .12s}
+.go:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #1F2A24}
+.go.r{background:#43168A}.go:disabled{opacity:.7}
+.er{color:#B0321A;font-weight:800;font-size:14px;margin:0 0 10px}.er:empty{display:none}
+.sm{font-size:13px;color:#4f5a54}
+:focus-visible{outline:3px solid #2F7DE1;outline-offset:2px}
+#ld{text-align:center;padding:40px 0;font:800 20px "Baloo Bhaina 2",sans-serif;color:#0B7A56}
+.cp{margin-top:22px;font-size:12px;color:#4f5a54;line-height:1.45;background:rgba(255,255,255,.75);border:1px dashed #b9c6b2;border-radius:14px;padding:10px 12px}.cp p{margin:0 0 6px}.cp p:last-child{margin:0}
+.st{position:fixed;pointer-events:none;font:700 18px Kalam,cursive;color:#5B2BB5;opacity:.85}
+@media(max-width:860px){.st{display:none}}
+@media(max-width:370px){.hero{grid-template-columns:1fr 96px}.art{width:96px}h1{font-size:29px}}
+@media (prefers-reduced-motion:no-preference){.art .bob{animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-4px)}}}
 [hidden]{display:none!important}
 </style>
 </head>
 <body>
 <div class="w">
-<img class="lg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" id="lg" alt="Vidyaansh IAS" width="172" height="44">
-<h1>OCS Preparation Tracker</h1>
-<p class="tg">Plan it. Track it. Crack it.</p>
+<span class="st" style="left:6vw;top:18vh;transform:rotate(-8deg)">consistency beats intensity ✎</span>
+<span class="st" style="right:6vw;top:58vh;transform:rotate(6deg)">one micro-topic a day ★</span>
+<div class="top"><div class="plate"><img class="lg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" id="lg" alt="Vidyaansh IAS" width="148" height="38"></div><span class="pill">Prelims + Mains</span></div>
+<div class="hero"><div><h1>OCS Preparation <span>Tracker<svg viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9C30 2 70 2 98 7" stroke="#FFD23F" stroke-width="5" fill="none" stroke-linecap="round"/></svg></span></h1>
+<p class="tg">Plan it. Track it. Crack it.</p></div><svg class="art" viewBox="0 0 140 150" aria-hidden="true"><ellipse cx="70" cy="142" rx="56" ry="6" fill="#1F2A24" opacity=".12"/>
+<rect x="22" y="118" width="96" height="20" rx="4" fill="#2F7DE1" stroke="#1F2A24" stroke-width="2"/><rect x="28" y="98" width="86" height="20" rx="4" fill="#E8532F" stroke="#1F2A24" stroke-width="2"/><rect x="18" y="78" width="98" height="20" rx="4" fill="#17A374" stroke="#1F2A24" stroke-width="2"/>
+<path d="M26 124h88M34 104h76M24 84h88" stroke="#fff" stroke-width="2" opacity=".7"/>
+<g class="bob"><path d="M56 78q-4-20 14-22q18 2 14 22z" fill="#7C47DA" stroke="#1F2A24" stroke-width="2"/>
+<circle cx="70" cy="40" r="14" fill="#F1C27D" stroke="#1F2A24" stroke-width="2"/><path d="M56 38q2-17 15-16q13 1 14 15q-8-8-29 1z" fill="#1F2A24"/>
+<circle cx="65" cy="41" r="1.8" fill="#1F2A24"/><circle cx="75" cy="41" r="1.8" fill="#1F2A24"/><path d="M66 47q4 3 8 0" stroke="#1F2A24" stroke-width="1.6" fill="none"/>
+<path d="M48 66l22 6 22-6v14l-22 6-22-6z" fill="#FFF" stroke="#1F2A24" stroke-width="2"/><path d="M70 72v14" stroke="#1F2A24" stroke-width="2"/><path d="M54 72l11 3M75 75l11-3M54 77l11 3M75 80l11-3" stroke="#9aa59e" stroke-width="1.5"/></g>
+<g transform="translate(112 22)"><circle r="12" fill="#FFD23F" stroke="#1F2A24" stroke-width="2"/><path d="M-4 14h8M-3 18h6" stroke="#1F2A24" stroke-width="2"/><path d="M0 -20v-4M16 -12l3-3M-16 -12l-3-3M20 0h4M-20 0h-4" stroke="#E8A10C" stroke-width="2.5" stroke-linecap="round"/></g>
+<path d="M16 40l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#FFD23F" stroke="#1F2A24" stroke-width="1.5"/></svg></div>
+<div class="feat"><span><i style="background:#17A374"></i>Micro-topic syllabus</span><span><i style="background:#7C47DA"></i>Readiness score</span><span><i style="background:#E8532F"></i>Prep games</span><span><i style="background:#2F7DE1"></i>Daily streak</span></div>
 <p id="ld" hidden>Loading your tracker…</p>
 <div class="cd" id="box" hidden>
  <div id="stu">
